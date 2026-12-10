@@ -1,16 +1,266 @@
 [
- {"id":"glass-rain","title":"The planet where it rains glass","script":"There is a planet where it rains glass. Sideways. It is called HD 189733 b, about sixty three light years from Earth. From far away it looks like a calm, deep blue world, just like our oceans. But that blue comes from tiny particles of silicate, basically glass, floating in its clouds. The winds there reach around eighty seven hundred kilometers per hour. That is several times faster than the speed of sound. So the glass does not fall down. It is blasted sideways. Imagine standing there. You would not last a second. Follow for a new space fact every day.","queries":["blue planet space","storm clouds timelapse","fast wind dust","galaxy stars"],"caption":"It rains glass. Sideways. 🌌"},
- {"id":"venus-day","title":"A day on Venus is longer than its year","script":"On Venus, a day lasts longer than a year. Venus spins incredibly slowly. One full rotation takes about two hundred forty three Earth days. But it circles the Sun in only two hundred twenty five days. So by the time Venus finishes one day, it has already finished a whole year. And it spins backwards compared to most planets, so the Sun rises in the west. Follow for a new space fact every day.","queries":["venus planet","sunrise clouds","planet orbit sun","golden clouds"],"caption":"Venus is weird. A day is longer than a year. ☀️"},
- {"id":"neutron-star","title":"A teaspoon of neutron star","script":"A single teaspoon of a neutron star would weigh billions of tons. When a giant star collapses, its core is crushed so tightly that atoms are squeezed into almost pure neutrons. A star more massive than our Sun ends up squeezed into a ball only about twenty kilometers wide. Nothing else we know of is this dense, apart from black holes. If you could somehow hold that teaspoon, it would pull everything toward it. Follow for a new space fact every day.","queries":["supernova explosion","star space","galaxy nebula","spoon close up"],"caption":"One teaspoon. Billions of tons. ⭐"},
- {"id":"black-hole-fall","title":"What happens if you fall into a black hole","script":"What happens if you fall into a black hole? First, gravity would pull your feet harder than your head. This stretching is called spaghettification. For a small black hole, it would happen long before you reach the edge. But from the outside, things look even stranger. Someone watching you would see you slow down and fade, never quite crossing the edge. For you, nothing special would happen at the moment you cross it. Follow for a new space fact every day.","queries":["black hole space","falling stars","astronaut space","galaxy center"],"caption":"Would you fall in? 🕳️"},
- {"id":"old-sunlight","title":"Sunlight is much older than you think","script":"The light from the Sun reaches you in about eight minutes. But that light is actually thousands of years old. Inside the Sun, energy bounces around in the dense core, again and again. Estimates say it can take anywhere from ten thousand to over a hundred thousand years to reach the surface. Only then does it take eight minutes to cross space to Earth. So the sunlight on your face started its journey long before human civilization. Follow for a new space fact every day.","queries":["sun closeup","sunlight rays","sun flare","sunrise earth"],"caption":"The sunlight on your face is ancient. ☀️"},
- {"id":"space-smell","title":"What space smells like","script":"Astronauts say space has a smell. After a spacewalk, when they bring their suits back inside, they describe it as burnt steak, hot metal, and welding fumes. Space itself is a vacuum, so there is nothing to smell. The scent comes from particles that stick to their suits and are released inside the airlock. It is one of the strangest things people have noticed about leaving Earth. Follow for a new space fact every day.","queries":["astronaut spacewalk","space station earth","earth from space","metal sparks"],"caption":"Space smells like burnt steak. 👨‍🚀"},
- {"id":"voyager","title":"Voyager 1 is still talking","script":"Voyager 1 launched in nineteen seventy seven, and it is still sending messages home. It left our solar system's bubble in two thousand twelve and is now over twenty four billion kilometers away. Its signal takes about a day to reach Earth. It runs on a tiny nuclear power source that is slowly fading, and engineers keep switching off instruments to keep it alive. A machine built before most of us were born, still talking from interstellar space. Follow for a new space fact every day.","queries":["space probe","stars deep space","earth satellite","galaxy stars"],"caption":"Built in the 70s. Still sending messages. 🛰️"},
- {"id":"moon-footprints","title":"Footprints on the Moon last millions of years","script":"The footprints on the Moon could last for millions of years. On Earth, wind and rain erase footprints in days. But the Moon has no wind, no rain, and almost no atmosphere. The only things that slowly wear them down are tiny space rocks hitting the surface. So the footprints left by the Apollo astronauts are still there, exactly where they walked. Follow for a new space fact every day.","queries":["moon surface","moon craters","footprints sand","full moon night"],"caption":"Apollo's footprints are still there. 🌕"},
- {"id":"saturn-float","title":"Saturn would float in water","script":"Saturn is so light that it would float in water, if you could find a bathtub big enough. It is the least dense planet in our solar system. It is mostly hydrogen and helium, the lightest elements there are. Its average density is lower than water. Of course, no ocean could ever hold it. But it is a great way to see just how fluffy a giant planet can be. Follow for a new space fact every day.","queries":["saturn planet","saturn rings","water splash slow motion","planet space"],"caption":"A planet that floats. 🪐"},
- {"id":"silent-space","title":"Space is silent, almost","script":"Space is silent, because sound needs something to travel through. There is almost no air in space, so sound has nothing to move through. But there is a catch. Astronomers have found pressure waves in the hot gas around a huge group of galaxies. NASA turned those waves into sound by raising their pitch, and the result is a deep, eerie drone. It is a note that is about fifty seven octaves below middle C, far too low for any human to hear. Follow for a new space fact every day.","queries":["galaxy cluster","nebula space","sound waves","dark space stars"],"caption":"Space is silent. Mostly. 🔇"},
- {"id":"stars-sand","title":"More stars than grains of sand","script":"There are more stars in the universe than grains of sand on every beach on Earth. Scientists estimate the observable universe holds somewhere between ten to the power of twenty two and ten to the power of twenty four stars. All the sand on Earth is estimated at around seven quintillion grains. The universe wins by a huge margin, and we can only see part of it. Follow for a new space fact every day.","queries":["beach sand close up","milky way night sky","stars timelapse","galaxy"],"caption":"Every grain of sand loses to the stars. ✨"},
- {"id":"andromeda","title":"Andromeda is heading toward us","script":"The Andromeda galaxy is heading straight toward us. It is about two and a half million light years away, and it is moving closer at roughly a hundred kilometers every second. Astronomers think the two galaxies could merge in several billion years, although newer studies say it is far from certain. Even if they do, the stars are so far apart that almost none would actually collide. Follow for a new space fact every day.","queries":["andromeda galaxy","galaxy spiral","night sky stars","space nebula"],"caption":"Two galaxies on a collision course. 🌌"},
- {"id":"moon-drift","title":"The Moon is drifting away","script":"The Moon is slowly drifting away from us. Every year it moves about three point eight centimeters farther from Earth, about as fast as your fingernails grow. Scientists measure it using mirrors left on the surface by Apollo astronauts, bouncing laser beams off them. Billions of years ago, the Moon was much closer and looked far bigger in the sky. Follow for a new space fact every day.","queries":["moon earth space","laser beam night","moon rising","full moon clouds"],"caption":"The Moon is leaving us. 🌙"},
- {"id":"olympus-mons","title":"The tallest volcano in the solar system","script":"The tallest volcano in the solar system is on Mars. It is called Olympus Mons, and it rises about twenty two kilometers high. That is roughly two and a half times the height of Mount Everest. It is so wide that if you stood on it, you would not even see its slopes curve away. Mars has weaker gravity and no moving tectonic plates, so its volcanoes keep growing for far longer. Follow for a new space fact every day.","queries":["mars surface","volcano eruption","mountain aerial","red planet"],"caption":"A volcano 2.5x taller than Everest. 🔴"}
+ {
+  "id": "mary-celeste",
+  "title": "THE SHIP FOUND WITH NOBODY ABOARD",
+  "script": "December fourth, eighteen seventy two. The crew of a ship called the Dei Gratia spots another vessel drifting in the Atlantic, sails half set, steering badly. They row over and find nothing. The Mary Celeste is completely empty. Ten people had been aboard: Captain Benjamin Briggs, his wife, their two year old daughter, and seven crew. The cargo of alcohol is still there. There is food and fresh water for months. Their belongings are still in the cabins. But the lifeboat is gone, and so is every single person. The last log entry was written about nine days earlier. Why would anyone leave a seaworthy ship in the middle of the ocean? A storm? Fear of an explosion? Something else? Nobody has ever found out. Follow for more true mysteries.",
+  "photos": [
+   "Mary Celeste",
+   "Mary Celeste brigantine painting",
+   "Dei Gratia",
+   "Atlantic Ocean storm painting",
+   "sailing ship at sea 19th century",
+   "brigantine ship painting",
+   "ship cabin 19th century",
+   "lifeboat 1870s"
+  ],
+  "alt": [
+   "stormy ocean",
+   "abandoned ship",
+   "old sailing ship",
+   "dark sea fog"
+  ],
+  "mood": "noir",
+  "caption": "The ship found with nobody aboard 👀",
+  "hashtags": "#mystery #unsolved #truestory #history #creepy #storytime #unexplained #fyp"
+ },
+ {
+  "id": "dyatlov",
+  "title": "NINE HIKERS. ONE TENT CUT FROM INSIDE",
+  "script": "February nineteen fifty nine. Nine experienced hikers set out across the Ural Mountains in Russia. They never come back. Search teams find their tent torn open, cut from the inside. Their boots and coats are still there, in the freezing dark. Footprints lead away from the tent, some of them barefoot, down toward the trees. Some of the hikers are found near a cedar tree, others farther away, some with serious injuries. Investigators concluded that they died because of a compelling natural force, and closed the case. Decades later, Russian authorities reopened it and blamed an avalanche. But many people still ask one question. Why would experienced hikers run into the freezing night, half dressed? Follow for more true mysteries.",
+  "photos": [
+   "Dyatlov Pass",
+   "Ural Mountains winter",
+   "tent in snow mountain",
+   "Kholat Syakhl",
+   "Soviet hikers 1959",
+   "snowy forest Russia",
+   "cedar tree snow",
+   "mountain blizzard"
+  ],
+  "alt": [
+   "snowy mountain night",
+   "tent in snow",
+   "dark forest winter",
+   "blizzard"
+  ],
+  "mood": "noir",
+  "caption": "Nine hikers. one tent cut from inside 👀",
+  "hashtags": "#mystery #unsolved #truestory #history #creepy #storytime #unexplained #fyp"
+ },
+ {
+  "id": "flannan",
+  "title": "THREE KEEPERS VANISHED FROM A LIGHTHOUSE",
+  "script": "December nineteen hundred. A remote lighthouse on the Flannan Isles, off the coast of Scotland. A passing ship notices that the light is out. Days later, a relief boat finally lands on the island. The door is closed, but nobody is there. The three keepers, James Ducat, Thomas Marshall and Donald MacArthur, have disappeared. Outside, investigators find damage to the landing area, and ropes and equipment scattered high above the sea. The three men were never seen again. The official theory is that a giant wave swept them away. But why would all three be outside, in the middle of a storm? Follow for more true mysteries.",
+  "photos": [
+   "Flannan Isles Lighthouse",
+   "Eilean Mor lighthouse",
+   "Scottish lighthouse storm",
+   "Outer Hebrides cliffs",
+   "lighthouse keeper 1900",
+   "storm waves lighthouse",
+   "lighthouse at night",
+   "Scotland sea cliffs"
+  ],
+  "alt": [
+   "lighthouse storm",
+   "stormy sea",
+   "dark cliff sea",
+   "lighthouse night"
+  ],
+  "mood": "noir",
+  "caption": "Three keepers vanished from a lighthouse 👀",
+  "hashtags": "#mystery #unsolved #truestory #history #creepy #storytime #unexplained #fyp"
+ },
+ {
+  "id": "roanoke",
+  "title": "115 PEOPLE VANISHED. ONE WORD LEFT BEHIND",
+  "script": "Fifteen eighty seven. More than a hundred English settlers build a colony on Roanoke Island, in what is now North Carolina. Their governor, John White, sails back to England for supplies. But a war with Spain keeps him away for three years. When he finally returns, the village is silent. The houses have been taken down. There are no bodies, and no signs of a battle. All that remains is a single word carved into a post: Croatoan. White had agreed on a secret signal, a cross, if the colonists were ever in danger. There was no cross. Where did one hundred and fifteen people go? Nobody knows. Follow for more true mysteries.",
+  "photos": [
+   "Roanoke Colony",
+   "John White Roanoke watercolor",
+   "Elizabethan ships",
+   "Virginia Dare",
+   "Roanoke Island",
+   "Outer Banks",
+   "Walter Raleigh",
+   "North Carolina coast forest"
+  ],
+  "alt": [
+   "colonial ship",
+   "dark forest",
+   "old map",
+   "foggy coast"
+  ],
+  "mood": "noir",
+  "caption": "115 people vanished. one word left behind 👀",
+  "hashtags": "#mystery #unsolved #truestory #history #creepy #storytime #unexplained #fyp"
+ },
+ {
+  "id": "dancing-plague",
+  "title": "THE TOWN THAT COULD NOT STOP DANCING",
+  "script": "July fifteen eighteen, Strasbourg. A woman steps into the street and begins to dance. She does not stop. Not for hours, not for days. Within a week, dozens of others join her. Within a month, around four hundred people are dancing, unable to stop. Doctors blame hot blood. The authorities decide the cure is more dancing. They build a stage, hire musicians, and even pay for the dancers. It only makes things worse. Records say some collapsed from exhaustion, and some may have died. Then, after about a month, it just ended. Historians still argue about why. Mass hysteria? Poisoned bread? Nobody knows. Follow for more true mysteries.",
+  "photos": [
+   "Dancing plague of 1518",
+   "Strasbourg medieval",
+   "dancing mania engraving",
+   "Brueghel dancing mania",
+   "medieval crowd street",
+   "Strasbourg Cathedral",
+   "medieval physician",
+   "medieval musicians"
+  ],
+  "alt": [
+   "medieval town",
+   "crowd dancing night",
+   "old church",
+   "dark street"
+  ],
+  "mood": "noir",
+  "caption": "The town that could not stop dancing 👀",
+  "hashtags": "#mystery #unsolved #truestory #history #creepy #storytime #unexplained #fyp"
+ },
+ {
+  "id": "voynich",
+  "title": "THE BOOK NOBODY CAN READ",
+  "script": "There is a book in a library at Yale University that nobody on Earth can read. It is called the Voynich manuscript. About two hundred and forty pages, filled with strange writing that matches no known alphabet. Radiocarbon dating places the pages in the early fourteen hundreds. The drawings show plants that scientists cannot identify, and tiny naked figures in green pools. Codebreakers from both world wars tried to crack it, and failed. Is it a lost language? An elaborate hoax? A secret code? Six hundred years later, no one can say. Follow for more true mysteries.",
+  "photos": [
+   "Voynich manuscript",
+   "Voynich manuscript plants",
+   "Voynich manuscript astronomical",
+   "Beinecke Library",
+   "medieval manuscript page",
+   "Wilfrid Voynich",
+   "Rudolf II",
+   "illuminated manuscript"
+  ],
+  "alt": [
+   "old book pages",
+   "ancient manuscript",
+   "candle old book",
+   "dark library"
+  ],
+  "mood": "noir",
+  "caption": "The book nobody can read 👀",
+  "hashtags": "#mystery #unsolved #truestory #history #creepy #storytime #unexplained #fyp"
+ },
+ {
+  "id": "tunguska",
+  "title": "THE EXPLOSION THAT LEFT NO CRATER",
+  "script": "June thirtieth, nineteen oh eight. A fireball tears across the sky above Siberia, and then the ground shakes. An explosion flattens around eighty million trees across more than two thousand square kilometers. Even people sixty kilometers away are thrown to the ground. For days afterward, the night sky glows over Europe. But when scientists finally reach the area almost twenty years later, they make a strange discovery. There is no crater. Most researchers believe a space rock exploded in the air before it hit the ground. But no large piece of it was ever found. Follow for more true mysteries.",
+  "photos": [
+   "Tunguska event",
+   "Kulik Tunguska expedition 1927",
+   "Tunguska fallen trees",
+   "Siberian taiga",
+   "meteor fireball",
+   "Leonid Kulik",
+   "comet 1908",
+   "flattened forest"
+  ],
+  "alt": [
+   "meteor sky",
+   "burning forest",
+   "siberia forest",
+   "night sky fire"
+  ],
+  "mood": "noir",
+  "caption": "The explosion that left no crater 👀",
+  "hashtags": "#mystery #unsolved #truestory #history #creepy #storytime #unexplained #fyp"
+ },
+ {
+  "id": "max-headroom",
+  "title": "THE DAY A TV SIGNAL WAS HIJACKED",
+  "script": "November twenty second, nineteen eighty seven. Chicago. During a sports news broadcast, the screen suddenly goes to static. Then a figure appears in a Max Headroom mask, in front of a swirling metal sheet, buzzing and jerking. It lasts about twenty five seconds, and then the broadcast returns. Two hours later, it happens again, on another station, and this time it is much stranger. Whoever did it had the equipment and the skill to take over a live television signal. The authorities investigated. Decades later, the person responsible has never been identified. Follow for more true mysteries.",
+  "photos": [
+   "Willis Tower Chicago",
+   "Chicago skyline 1980s",
+   "television antenna tower",
+   "cathode ray tube television",
+   "video noise static",
+   "television studio 1980s",
+   "Chicago night skyline",
+   "television broadcast tower"
+  ],
+  "alt": [
+   "television static",
+   "old television",
+   "tv tower night",
+   "dark room tv"
+  ],
+  "mood": "noir",
+  "caption": "The day a tv signal was hijacked 👀",
+  "hashtags": "#mystery #unsolved #truestory #history #creepy #storytime #unexplained #fyp"
+ },
+ {
+  "id": "wow-signal",
+  "title": "THE SIGNAL FROM SPACE THAT NEVER CAME BACK",
+  "script": "August fifteenth, nineteen seventy seven. A radio telescope in Ohio picks up an extremely strong signal from deep space. It lasts for seventy two seconds. A few days later, astronomer Jerry Ehman finds it in the printout, circles it in red ink, and writes one word next to it: Wow. The signal came from the direction of the constellation Sagittarius, on a frequency scientists have long considered a natural channel for alien communication. Astronomers have searched the same spot ever since. The signal has never been heard again. Follow for more true mysteries.",
+  "photos": [
+   "Big Ear radio telescope",
+   "Wow! signal",
+   "Sagittarius constellation",
+   "radio telescope",
+   "Ohio State University Big Ear",
+   "Milky Way galactic center",
+   "star field Sagittarius",
+   "Arecibo Observatory"
+  ],
+  "alt": [
+   "radio telescope night",
+   "night sky stars",
+   "computer printout",
+   "galaxy"
+  ],
+  "mood": "noir",
+  "caption": "The signal from space that never came back 👀",
+  "hashtags": "#mystery #unsolved #truestory #history #creepy #storytime #unexplained #fyp"
+ },
+ {
+  "id": "green-children",
+  "title": "TWO CHILDREN WITH GREEN SKIN",
+  "script": "England, the twelfth century. Villagers in Woolpit find two children near a pit. Their skin is green. They speak a language no one understands, and they refuse to eat anything except raw beans. The boy grows ill and dies. The girl slowly learns English, and her skin gradually turns normal. When she is asked where she came from, she tells a strange story about a twilight land with no sun. Medieval writers recorded the story, and it has never been explained. Illness? Lost orphans? Or something stranger? Follow for more true mysteries.",
+  "photos": [
+   "Woolpit",
+   "Green Children of Woolpit",
+   "medieval English village",
+   "Suffolk medieval church",
+   "medieval illuminated manuscript children",
+   "medieval wolf pit",
+   "medieval forest",
+   "Bury St Edmunds abbey"
+  ],
+  "alt": [
+   "medieval village",
+   "misty forest",
+   "stone church night",
+   "old village fog"
+  ],
+  "mood": "noir",
+  "caption": "Two children with green skin 👀",
+  "hashtags": "#mystery #unsolved #truestory #history #creepy #storytime #unexplained #fyp"
+ },
+ {
+  "id": "deering",
+  "title": "THE GHOST SHIP OF CAPE HATTERAS",
+  "script": "January thirty first, nineteen twenty one. A five masted ship is stuck on a sandbar off North Carolina. Her sails are still set. But when rescuers climb aboard, there is no one there. The crew of the Carroll A. Deering is gone. The lifeboats are missing, along with navigation equipment and the ship's papers. Days earlier, a lightship crew had reportedly seen her pass, and a man on deck shouted that the anchors were lost. Investigators suspected mutiny, piracy, or smugglers. Nobody ever found a body, or the answer. Follow for more true mysteries.",
+  "photos": [
+   "Carroll A. Deering",
+   "Cape Hatteras Diamond Shoals",
+   "five-masted schooner",
+   "Cape Hatteras lighthouse",
+   "Bermuda Triangle",
+   "United States Coast Guard 1920s",
+   "schooner at sea",
+   "Outer Banks shipwreck"
+  ],
+  "alt": [
+   "shipwreck beach",
+   "stormy sea",
+   "abandoned ship",
+   "foggy sea"
+  ],
+  "mood": "noir",
+  "caption": "The ghost ship of cape hatteras 👀",
+  "hashtags": "#mystery #unsolved #truestory #history #creepy #storytime #unexplained #fyp"
+ }
 ]

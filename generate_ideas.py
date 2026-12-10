@@ -15,7 +15,7 @@ prompt = f"""Write 7 NEW TikTok space/science fact scripts for a faceless channe
 - 120-150 words each (about 45-55 seconds when spoken). Hook in the first sentence. Plain spoken English, no emojis, numbers written as words.
 - End each with: Follow for a new space fact every day.
 - Do not repeat these topics: {used}
-Return ONLY a JSON array. Each item: {{"id": short-slug, "title": str, "script": str, "queries": [4 short stock-video search terms], "caption": short caption with one emoji}}"""
+Return ONLY a JSON array. Each item: {{"id": short-slug, "title": str, "script": str, "queries": [4 short stock-video search terms], "scenes": [5 items from: planet:blue, venus:orange, moon:gray, star:orange, galaxy:purple, nebula:blue, hole:orange; palettes allowed: blue, purple, orange, green, red, gray], "caption": short caption with one emoji}}"""
 req = urllib.request.Request("https://api.anthropic.com/v1/messages",
     data=json.dumps({"model": MODEL, "max_tokens": 6000, "messages": [{"role": "user", "content": prompt}]}).encode(),
     headers={"x-api-key": KEY, "anthropic-version": "2023-06-01", "content-type": "application/json"})
