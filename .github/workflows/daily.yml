@@ -33,7 +33,7 @@ jobs:
         run: python generate_ideas.py
       - name: Video maken
         if: steps.gate.outputs.go == '1'
-        env: { PEXELS_API_KEY: "${{ secrets.PEXELS_API_KEY }}" }
+        env: { PEXELS_API_KEY: "${{ secrets.PEXELS_API_KEY }}", PIXABAY_API_KEY: "${{ secrets.PIXABAY_API_KEY }}" }
         run: python make_video.py
       - name: Publiceren (optioneel)
         if: steps.gate.outputs.go == '1'
